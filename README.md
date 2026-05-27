@@ -42,5 +42,9 @@ python recommender.py
 - pandas
 - scikit-learn (TF-IDF + Cosine Similarity)
 
+## Screenshot
+![Output](screenshot.png)
+
+
 ## Developer
 Mayar Yasser | DecodeLabs Batch 2026
